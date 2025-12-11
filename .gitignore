@@ -1,0 +1,19 @@
+# Git
+node_modules/
+.env
+
+# Hardhat
+cache/
+artifacts/
+coverage/
+coverage.json
+typechain/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Misc
+.DS_Store
+*.log
+deployment.json
